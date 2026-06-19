@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "101719067445",
+    "project_id": "comic-manga-reader",
+    "storage_bucket": "comic-manga-reader.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101719067445:android:875c78db4116c6ebd35a7c",
+        "android_client_info": {
+          "package_name": "com.example.comic_manga_reader"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkkllBS_WS6rgNVfIbla5YDzYLGqR5RUk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
